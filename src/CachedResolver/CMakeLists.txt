@@ -43,6 +43,7 @@ target_link_libraries(${AR_CACHEDRESOLVER_TARGET_LIB}
 target_include_directories(${AR_CACHEDRESOLVER_TARGET_LIB}
     PUBLIC
     ${AR_PYTHON_INCLUDE_DIR}
+    ${AR_TBB_INCLUDE_DIR}
     ${AR_PXR_INCLUDE_DIR}
     ${AR_BOOST_INCLUDE_DIR}
 )
